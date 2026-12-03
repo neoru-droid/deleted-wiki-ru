@@ -1,17 +1,16 @@
 # Deleted Wiki: Clean Up the Lost Files - Русификатор
 
-3 039 строк: 631 предмет каталога, 15 скриптов, форум, 250 реплик вИИрона, экран 29 достижений в «Состоянии хранилища», шрифт Underdog и поиск `е/ё` (`v1.0`, Steam `1.0.24`, сборка `26304123`, Windows, Steam Deck и macOS).
+3 039 строк: 631 предмет каталога, 15 скриптов, форум, 250 реплик вИИрона, экран 29 достижений в «Состоянии хранилища», шрифт Underdog и поиск `е/ё` (`v1.1`, 0 `.exe`, Steam `1.0.24`, сборка `26304123`, Windows и Steam Deck).
 
 ## Скачать
-**[Скачать русификатор v1.0 (ZIP)](https://github.com/neoru-droid/deleted-wiki-ru/releases/download/v1.0.0/DeletedWiki-RU-v1.0.zip)** · [Как установить](#установка) · [Руководство в Steam](https://steamcommunity.com/sharedfiles/filedetails/?id=3842897222)
+**[Скачать русификатор v1.1 (0 .exe, ZIP)](https://github.com/neoru-droid/deleted-wiki-ru/releases/latest)** · **VirusTotal:** [0/65](https://www.virustotal.com/gui/file/ed5f031bc893ec32b08c2c8ee7c727f60d53c63a4509120d8a55e74b11ec18bc) · [Как установить](#установка) · [Руководство в Steam](https://steamcommunity.com/sharedfiles/filedetails/?id=3842897222)
 
 ![Deleted Wiki: Clean Up the Lost Files - Русификатор](docs/screenshots/cover_wide.png)
 
 ## Установка
-1. **Windows:** закройте игру, распакуйте архив и запустите `DeletedWiki-RU-Setup.exe` -> **«Установить русификатор»** *(при окне SmartScreen: «Подробнее» -> «Выполнить в любом случае»)*.
-2. **Steam Deck / Linux:** распакуйте архив в одну папку и выполните `sh install-steamdeck.sh`.
-3. **macOS:** распакуйте архив и запустите `install-macos.command` в Finder.
-4. **Откат:** кнопка **«Вернуть оригинал»** в том же установщике.
+1. **Windows (0 .exe):** закройте игру, распакуйте архив целиком и запустите `DeletedWiki-RU-Install.bat` -> **«Установить русификатор»**.
+2. **Steam Deck / Linux / macOS:** распакуйте архив целиком и выполните `chmod +x install-steamdeck.sh && ./install-steamdeck.sh`.
+3. **Откат:** кнопка **«Вернуть оригинал»** в том же установщике.
 
 ## Что внутри
 - Каталог EmberCraft (631 предмет, 7 разделов, 25 полок), портал, 15 скриптов, забеги на время и экран 29 достижений в «Состоянии хранилища».
