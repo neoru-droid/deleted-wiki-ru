@@ -29,7 +29,9 @@
 
 </details>
 
-Перевод сделан нейросетью и проверен в игре. Найдёте опечатку или косяк - пишите в [Issues](https://github.com/neoru-droid/deleted-wiki-ru/issues).
+## Обратная связь
+
+Перевод сделан нейросетью и проверен в игре. Если нашли опечатку, неточный термин или обрезание строки, скиньте скриншот в комментариях под [открытым постом перевода на Boosty](https://boosty.to/cd_tixo/posts/7446d8dd-7024-4e12-9a7e-9e93afa01ec7?utm_source=github&utm_medium=readme_feedback&utm_campaign=deleted-wiki) (без регистрации на GitHub) или откройте [Issue на GitHub](https://github.com/neoru-droid/deleted-wiki-ru/issues/new), поправлю.
 
 [Релизы](https://github.com/neoru-droid/deleted-wiki-ru/releases) · [MIT](LICENSE) · Автор: `neoru-droid`
 
