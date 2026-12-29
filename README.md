@@ -1,9 +1,12 @@
-# Deleted Wiki: Clean Up the Lost Files - Русификатор
+# Deleted Wiki: Clean Up the Lost Files - Русификатор [RU]
 
-Каталог, скрипты, форум, реплики вИИрона, экран достижений в «Состоянии хранилища», кириллический шрифт и поиск `е/ё` (`v1.1`, Steam `1.0.24`, сборка `26304123`, Windows и Steam Deck).
+Каталог, скрипты, форум, реплики вИИрона, экран достижений в «Состоянии хранилища», кириллический шрифт и поиск `е/ё` (`v1.2`, Steam `1.0.24`, BuildID `26304123`, Windows, Steam Deck и macOS).
 
 ## Скачать
-**[Скачать русификатор v1.1 (ZIP)](https://github.com/neoru-droid/deleted-wiki-ru/releases/latest)** · **VirusTotal:** [0/65](https://www.virustotal.com/gui/file/ed5f031bc893ec32b08c2c8ee7c727f60d53c63a4509120d8a55e74b11ec18bc) · [Как установить](#установка) · [Руководство в Steam](https://steamcommunity.com/sharedfiles/filedetails/?id=3842897222)
+**[Скачать русификатор v1.2 (DeletedWiki-RU-v1.2.zip)](https://github.com/neoru-droid/deleted-wiki-ru/releases/latest)** · **VirusTotal:** [0/65](https://www.virustotal.com/gui/file/e8116428c498c32578bc4c99a744586b1d2f42046e39f585758a37b9be8d00e6) · [Как установить](#установка) · [Страница на neoru-droid.com](https://neoru-droid.com/games/deleted-wiki/) · [Руководство в Steam](https://steamcommunity.com/sharedfiles/filedetails/?id=3842897222)
+
+- **Что нового в v1.2 (BuildID `26304123`):** переведены все 24 пропущенных блока (режим «Нуллбейн», все 7 выпусков «Вестника Эмберкрафта», 14 избранных статей со «Сферой шёпота», блок «Знаете ли вы...», спам-письма, заметка «План структуры», кнопки удаления, «hearth32.dll не найден», «Состояния» / «обычный» / заготовка, тег «всех» в призыве предмета, дата «6 февраля 2007», таблица вклада на мемориале Робин и «Модератор»).
+- **SHA-256 (`DeletedWiki-RU-v1.2.zip`, 1 692 122 Б):** `e8116428c498c32578bc4c99a744586b1d2f42046e39f585758a37b9be8d00e6`
 
 ![Deleted Wiki: Clean Up the Lost Files - Русификатор](docs/screenshots/cover_wide.png)
 
@@ -14,7 +17,7 @@
 
 ## Что внутри
 - Каталог EmberCraft (631 предмет, 7 разделов, 25 полок), портал, 15 скриптов, забеги на время и экран 29 достижений в «Состоянии хранилища».
-- Письма админов 2007 года, форум, архив Нуллбейна, книга памяти, финал и реплики вИИрона.
+- Письма админов 2007 года, форум, все 7 выпусков «Вестника Эмберкрафта», спам-письма, архив Нуллбейна, книга памяти, финал и реплики вИИрона.
 - Кириллический шрифт в стиле оригинала, склонения счётчиков и поиск без различения `е` и `ё`.
 
 ## Скриншоты
@@ -29,9 +32,9 @@
 
 </details>
 
-## Обратная связь
+## Открытый словарь и обратная связь
 
-Перевод сделан нейросетью и проверен в игре. Если нашли опечатку, неточный термин или обрезание строки, скиньте скриншот в комментариях под [открытым постом перевода на Boosty](https://boosty.to/cd_tixo/posts/7446d8dd-7024-4e12-9a7e-9e93afa01ec7?utm_source=github&utm_medium=readme_feedback&utm_campaign=deleted-wiki) (без регистрации на GitHub) или откройте [Issue на GitHub](https://github.com/neoru-droid/deleted-wiki-ru/issues/new), поправлю.
+Исходный словарь перевода опубликован в [`translations/ru_dict.json`](translations/ru_dict.json) под лицензией MIT. Перевод сделан нейросетью и проверен в игре. Если нашли опечатку, неточный термин или обрезание строки, скиньте скриншот в комментариях под [открытым постом перевода на Boosty](https://boosty.to/cd_tixo/posts/7446d8dd-7024-4e12-9a7e-9e93afa01ec7?utm_source=github&utm_medium=readme_feedback&utm_campaign=deleted-wiki) (без регистрации на GitHub) или откройте [Issue на GitHub](https://github.com/neoru-droid/deleted-wiki-ru/issues/new/choose), поправлю.
 
 [Релизы](https://github.com/neoru-droid/deleted-wiki-ru/releases) · [MIT](LICENSE) · Автор: `neoru-droid`
 
